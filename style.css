@@ -1,0 +1,192 @@
+/* RESET BÁSICO: Remove margens padrão dos navegadores para evitar quebras de layout */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BASE */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    transition: 0.3s; /* Transição suave para a troca de tema claro/escuro */
+    padding-top: 70px; /* Evita que o conteúdo inicial fique escondido sob o menu fixo */
+}
+
+/* NAVBAR */
+header {
+    position: fixed; /* Mantém o cabeçalho sempre visível no topo da tela */
+    width: 100%;
+    top: 0;
+    background: #0f172a;
+    color: white;
+    z-index: 1000; /* Garante que o menu sobreponha outros elementos */
+}
+
+/* Uso de Flexbox para alinhar a logo e o menu lado a lado */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* BOTÕES E HAMBÚRGUER */
+.btn-theme, .hamburger {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.hamburger {
+    display: none; /* Oculto por padrão em telas grandes */
+}
+
+/* SEÇÕES */
+.section {
+    padding: 100px 40px;
+    min-height: 100vh;
+    scroll-margin-top: 80px; /* Compensa a altura do header fixo ao clicar nas âncoras */
+}
+
+h1, h2 {
+    margin-bottom: 15px;
+}
+
+/* CARDS DE CONTEÚDO */
+.card {
+    background: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efeito de elevação ao passar o mouse */
+}
+
+.card ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+/* FORMULÁRIO */
+.form-group {
+    margin-bottom: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.btn-submit {
+    background: #38bdf8;
+    border: none;
+    padding: 12px;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background: #0284c7;
+}
+
+#form-msg {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* CONTATO */
+.contato-lista {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.contato-lista li {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.contato-lista a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.contato-lista a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0f172a;
+    color: white;
+}
+
+/* DARK MODE: Classes aplicadas via JavaScript */
+.dark {
+    background: #020617;
+    color: white;
+}
+
+.dark .card {
+    background: #0f172a;
+}
+
+/* RESPONSIVIDADE (MEDIA QUERIES) */
+@media (max-width: 768px) {
+    /* Esconde o menu normal e o transforma em uma lista vertical */
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #0f172a;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        padding: 20px;
+        width: 100%;
+    }
+
+    /* Classe ativada pelo JS para exibir o menu no mobile */
+    .nav-links.active {
+        display: flex;
+    }
+
+    /* Exibe o botão de hambúrguer */
+    .hamburger {
+        display: block;
+    }
+}

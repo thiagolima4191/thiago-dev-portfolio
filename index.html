@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Thiago Lima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Thiago Lima</div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#experiencia">Experiência</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><button id="theme-toggle" class="btn-theme">🌓</button></li>
+            </ul>
+
+            <button class="hamburger" id="hamburger">☰</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="sobre" class="section">
+            <h1>Thiago Lima</h1>
+            <h3>Desenvolvedor Web | Suporte Técnico | Infraestrutura de TI</h3>
+
+            <p>
+                Profissional de tecnologia com experiência em desenvolvimento de software,
+                suporte técnico e infraestrutura de redes, focado em soluções eficientes e melhoria contínua.
+            </p>
+
+            <p>
+                Experiência com HTML, CSS, JavaScript, PHP, PostgreSQL e ambientes Linux.
+            </p>
+        </section>
+
+        <section id="formacao" class="section">
+            <h2>Formação</h2>
+
+            <ul>
+                <li><strong>Engenharia de Software</strong> – UNINTER (2028)</li>
+                <li>Ensino Médio – Colégio Adventista</li>
+            </ul>
+
+            <h2>Cursos</h2>
+            <ul>
+                <li>Linux Experience – DIO</li>
+                <li>Git Workflow – UpInside</li>
+                <li>POO – Alura</li>
+            </ul>
+        </section>
+
+        <section id="experiencia" class="section">
+            <section id="experiencia" class="section">
+                <h2>Experiência Profissional</h2>
+
+                <article class="card">
+                    <h3>Analista de Suporte Técnico</h3>
+                    <p><strong>Grupo Muffato</strong> | Nov 2025 - Atual</p>
+                    <p>
+                        Atuação no suporte técnico da sede administrativa, garantindo disponibilidade dos equipamentos e
+                        agilidade nos atendimentos. Manutenção de computadores, impressoras e periféricos. Responsável
+                        por controles internos, suporte à rede e resolução de incidentes utilizando GLPI, Active
+                        Directory e acesso remoto.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Desenvolvedor PHP</h3>
+                    <p><strong>ONIXSEVEN</strong> | Ago 2021 - Abr 2024</p>
+                    <p>
+                        Desenvolvimento web com foco em PHP e bancos de dados PostgreSQL, garantindo a manutenção,
+                        integração e evolução de sistemas internos.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Analista de Suporte</h3>
+                    <p><strong>Cantoni Revisões</strong> | Nov 2013 - Jun 2014</p>
+                    <p>
+                        Atuação em Londrina e região com foco em suporte para Help Desk, manutenção de hardware e
+                        atendimento técnico ao usuário.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Estagiário de T.I.</h3>
+                    <p><strong>Amcor Flexibles</strong> | Jan 2013 - Abr 2013</p>
+                    <p>
+                        Apoio na manutenção de hardware de computadores e participação direta em atividades de
+                        integração da equipe técnica.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Monitor de Alunos</h3>
+                    <p><strong>Igreja Adventista do Sétimo Dia (CAL)</strong> | Out 2010 - Abr 2012</p>
+                    <p>
+                        Desenvolvimento de habilidades interpessoais, liderança, relações com a mídia e atividades de
+                        integração de equipe no Colégio Adventista de Londrina.
+                    </p>
+                </article>
+            </section>
+        </section>
+
+        <section id="portfolio" class="section">
+            <h2>Portfólio</h2>
+
+            <article class="card">
+                <h3>Portfólio Pessoal</h3>
+                <p>Site desenvolvido com HTML, CSS e JavaScript puros (Atividade UNINTER).</p>
+                <a href="#" target="_blank">Ver projeto</a>
+            </article>
+
+            <article class="card">
+                <h3>Automação</h3>
+                <p>Scripts para otimização de tarefas e rotinas de infraestrutura.</p>
+            </article>
+        </section>
+
+        <section id="contato" class="section">
+            <h2>Contato</h2>
+
+            <ul class="contato-lista">
+                <li>📧 <a href="mailto:thiagolima4191@gmail.com">thiagolima4191@gmail.com</a></li>
+                <li>💼 <a href="https://www.linkedin.com/in/thiago-gomes-de-lima/" target="_blank">LinkedIn</a></li>
+                <li>💻 <a href="https://github.com/thiagolima4191" target="_blank">GitHub</a></li>
+            </ul>
+
+            <form id="contact-form">
+                <input type="text" id="nome" placeholder="Seu nome" required>
+                <input type="email" id="email" placeholder="Seu email" required>
+                <textarea id="mensagem" placeholder="Sua mensagem" required></textarea>
+                <button type="submit">Enviar</button>
+
+                <p id="form-msg"></p>
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Thiago Lima</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
